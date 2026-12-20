@@ -20,6 +20,8 @@ jobs:
 
       - name: Set up Android SDK & NDK
         uses: android-actions/setup-android@v3
+        with:
+           packages: ''
 
       - name: Install NDK & CMake for vulkan_probe.cpp
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0" "ndk;27.0.12077973" "cmake;3.22.1"
